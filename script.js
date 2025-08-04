@@ -71,6 +71,9 @@ function displayWeatherInfo(data){
     descriptionElement.classList.add("description");
 }
 
+
+
+
 function getweatherIcon(weatherId){
     if (weatherId >= 200 && weatherId < 300){
         return `⛈️`;
